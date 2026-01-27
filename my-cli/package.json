@@ -1,0 +1,12 @@
+{
+  "name": "my-cli",
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "vite": "^7.3.1"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  },
+  "bin": "dist/cli.js"
+}

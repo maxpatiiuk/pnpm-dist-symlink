@@ -1,0 +1,8 @@
+{
+  "name": "pnpm-dist-symlink",
+  "packageManager": "pnpm@10.28.1",
+  "type": "module",
+  "dependencies": {
+    "my-cli": "workspace:*"
+  }
+}
